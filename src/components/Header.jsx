@@ -142,7 +142,7 @@ export function Header() {
   }, []);
 
   const handleNav = (e, path) => {
-    e.preventDefault(); // NavLink ka default navigation stop
+    e.preventDefault();
 
     if (document.startViewTransition) {
       document.startViewTransition(() => {

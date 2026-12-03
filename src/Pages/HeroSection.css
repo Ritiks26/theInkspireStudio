@@ -79,7 +79,7 @@
   justify-content: end;
   overflow: hidden;
   padding: 1rem;
-  font-family: var(--font-3);
+  font-family: almarena;
 
   .hero-heading {
     @media (width < 640px) {

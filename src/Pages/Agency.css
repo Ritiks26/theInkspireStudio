@@ -497,7 +497,7 @@
     font-size: clamp(2.75rem, 1.8214rem + 4.6429vw, 6rem);
     text-align: left;
     text-transform: uppercase;
-    font-family: var(--font-3);
+    font-family: almarena;
     font-weight: 500;
     width: 50%;
 
@@ -588,7 +588,7 @@
         .we-provide {
           width: 100%;
           display: flex;
-          justify-content: center;
+          justify-content: space-between;
           border-top: 1px solid rgb(0, 0, 0);
           position: relative;
           font-size: clamp(1rem, 0.9714rem + 0.1429vw, 1.1rem);
@@ -650,7 +650,7 @@
     font-size: clamp(2rem, 5vw, 2.75rem);
     color: var(font-black);
     text-align: center;
-    font-family: var(--font-3);
+    font-family: almarena;
   }
 }
 

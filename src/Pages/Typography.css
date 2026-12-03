@@ -116,10 +116,10 @@
 
   &:nth-child(4) {
     .font-name {
-      font-family: var(--font-3);
+      font-family: almarena;
     }
     .font-wrapper p {
-      font-family: var(--font-3);
+      font-family: almarena;
       font-weight: 300;
     }
   }
@@ -143,7 +143,7 @@
   }
 
   p {
-    font-family: var(--font-3);
+    font-family: almarena;
     font-size: clamp(0.85rem, 0.7357rem + 0.5714vw, 1.25rem);
     font-weight: 300;
     font-style: italic;
@@ -176,7 +176,7 @@
 
     &:nth-child(2) {
       font-size: 3rem;
-      font-family: var(--font-3);
+      font-family: almarena;
       width: 100%;
     }
   }

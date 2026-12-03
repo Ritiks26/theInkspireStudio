@@ -492,10 +492,13 @@ export function Agency() {
                       alt=""
                     />
                     {work.weProvide.map((provide, i) => (
-                      <div key={i} className="we-provide">
-                        <p>{provide}</p>
-                        <div className="agency-work-wrapper"></div>
-                      </div>
+                      <>
+                        <div key={i} className="we-provide">
+                          <p>{provide}</p>
+                          <div className="count">01</div>
+                          <div className="agency-work-wrapper"></div>
+                        </div>
+                      </>
                     ))}
                   </div>
                 </div>
